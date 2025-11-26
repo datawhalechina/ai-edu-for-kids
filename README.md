@@ -205,6 +205,14 @@ AI伦理与社会责任是学生在智能社会中践行技术向善的价值准
     </tr>
 </table>
 
+#### 五年级教材
+- [基础知识](https://c0mftg7sg8q.feishu.cn/docx/JkUpdaE2yokoeExxL9fcHERxnqe?from=from_copylink)
+- [伦理与安全](https://zishu-co.feishu.cn/docx/RwxbdV2GYoMaVaxmqLmcORK2nee?from=from_copylink)
+- [数据与感知](https://g1gtuw6cia0.feishu.cn/docx/MJuDdiXgToHSfHxgCl4cgFBHnrc?from=from_copylink)
+- [算法与模型](https://datawhale-p2s.feishu.cn/docx/Nk0sdlCyzoEetyxHEPOcTldunHe?from=from_copylink)
+- [跨学科实践](https://ai.feishu.cn/docx/E92bd2UVqoXh9Pxg5O8cqGjjnqh?from=from_copylink)
+
+
 ### 第四学段（7-9年级）
 
 <table border="1">
